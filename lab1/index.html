@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личная страница - Платонов Дмитрий</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-decor">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <svg class="logo-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path id="laptop" d="M4 17V6a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v11M2 17h20l-1 2H3zM10 9l-2 2 2 2m4-4 2 2-2 2"/>
+                </svg>
+                <span class="logo-text">DevPort</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Блок с основной информацией о себе -->
+        <section id="about-main" class="card profile-card">
+            <div class="profile-image-container">
+                <img src="icon.png" alt="Платонов Дмитрий" class="profile-image">
+            </div>
+            <div class="profile-info">
+                <h1>Платонов Дмитрий</h1>
+                <p class="subtitle">Студент / Начинающий разработчик</p>
+                <div class="info-list">
+                    <div class="info-item">
+                        <span class="info-label">Возраст:</span>
+                        <span class="info-value">19 лет</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Группа:</span>
+                        <span class="info-value">ИВ-522</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Блок с дополнительной информацией (интересы, навыки, языки) -->
+        <section id="about-details" class="details-section">
+            <div class="card details-card">
+                <h2>Мои интересы</h2>
+                <ul class="interests-list">
+                    <li>Приправыч</li>
+                    <li>Искусственный интеллект и машинное обучение</li>
+                    <li>Аниме</li>
+                    <li>Пауэрлифтинг</li>
+                </ul>
+            </div>
+
+            <div class="card details-card">
+                <h2>Навыки программирования</h2>
+                <div class="skills-container">
+                    <div class="skill-tag">Работа с Git</div>
+                    <div class="skill-tag">Базовое администрирование Linux</div>
+                    <div class="skill-tag">ООП</div>
+                    <div class="skill-tag">Основы СУБД</div>
+                </div>
+            </div>
+
+            <div class="card details-card">
+                <h2>Владение языками программирования</h2>
+                <div class="languages-container">
+                    <div class="lang-item">
+                        <span class="lang-name">JavaScript</span>
+                        <div class="progress-bar"><div class="progress" style="width: 65%;"></div></div>
+                    </div>
+                    <div class="lang-item">
+                        <span class="lang-name">Python</span>
+                        <div class="progress-bar"><div class="progress" style="width: 65%;"></div></div>
+                    </div>
+                    <div class="lang-item">
+                        <span class="lang-name">HTML5 / CSS3</span>
+                        <div class="progress-bar"><div class="progress" style="width: 35%;"></div></div>
+                    </div>
+                    <div class="lang-item">
+                        <span class="lang-name">C</span>
+                        <div class="progress-bar"><div class="progress" style="width: 40%;"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-logo">
+                <svg class="logo-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <use href="#laptop"/>
+                </svg>
+                <span class="logo-text">DevPort</span>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

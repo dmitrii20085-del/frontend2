@@ -1,0 +1,39 @@
+Проверка с установленными пакетами лабораторной №8.
+npm notice run finance-tracker@1.0.0 test
+npm notice run jest --runInBand && node --test api.test.js
+
+Test Suites: 2 passed, 2 total
+Tests:       5 passed, 5 total
+Snapshots:   0 total
+Time:        0.322 s, estimated 1 s
+Ran all test suites.
+✔ api.test.js (75.089307ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 81.482714
+npm notice run finance-tracker@1.0.0 build
+npm notice run npm run typecheck && vite build
+npm notice run finance-tracker@1.0.0 typecheck
+npm notice run tsc --noEmit
+vite v8.3.3 building client environment for production...
+transforming...
+✓ 154 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.42 kB │ gzip:   0.31 kB
+dist/assets/index-Bj2s2nev.css    2.73 kB │ gzip:   1.10 kB
+dist/assets/index-BJUaoNUy.js   353.62 kB │ gzip: 114.28 kB
+
+✓ built in 151ms
+npm notice run finance-tracker@1.0.0 test:e2e
+npm notice run playwright test --list
+Listing tests:
+  transactions.spec.ts:3:1 › Добавление расхода, фильтрация и удаление
+  transactions.spec.ts:30:1 › Повтор после ошибки загрузки
+Total: 2 tests in 1 file
+VERIFIED

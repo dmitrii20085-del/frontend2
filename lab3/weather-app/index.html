@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Погодное приложение</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-decor">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+    <div id="app">
+        <h1>Прогноз погоды</h1>
+        <div class="controls">
+            <div id="suggestions" class="hidden"></div>
+            <button id="refreshBtn">Обновить</button>
+            <button id="searchBtn">Поиск города</button>
+            <input type="text" id="cityInput" placeholder="Введите город">
+        </div>
+        <div id="weatherResult">
+            <div id="loader" class="hidden"><div class="spinner"></div></div>
+
+            <!-- Блок отображения погоды -->
+            <div id="weatherContent">
+                <div id="weatherIcon"></div>
+                <div id="weatherDetails"></div>
+                <div id="forecast">
+                    <h3>Прогноз на 5 дней:</h3>
+                    <div id="forecastList" style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;"></div>
+                </div>
+            </div>
+
+            <!-- Экран ошибки с выводом кода ошибки -->
+            <div id="errorScreen" class="error-screen hidden">
+                <div id="errorIcon" class="error-icon">⚠️</div>
+                <h2 id="errorTitle" class="error-title">Ошибка</h2>
+                <p id="errorMessage" class="error-message"></p>
+                <div class="error-code-badge">
+                    <span>Код ошибки:</span>
+                    <strong id="errorCode">-</strong>
+                </div>
+                <button id="retryBtn" class="retry-btn">Повторить попытку</button>
+            </div>
+        </div>
+        <div id="history">
+            <h3>История поиска:</h3>
+            <ul id="historyList"></ul>
+        </div>
+    </div>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

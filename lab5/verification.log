@@ -1,0 +1,26 @@
+Зависимости установлены через npm ci --offline.
+npm notice run finance-tracker@1.0.0 test
+npm notice run node --test
+✔ api.test.js (54.376706ms)
+✔ finance.test.js (51.417605ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 73.802954
+npm notice run finance-tracker@1.0.0 build
+npm notice run vite build
+vite v8.3.3 building client environment for production...
+transforming...
+✓ 89 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.42 kB │ gzip:  0.31 kB
+dist/assets/index-DGEz5A0i.css    2.78 kB │ gzip:  1.12 kB
+dist/assets/index-z4rnEiRZ.js   277.05 kB │ gzip: 89.77 kB
+
+✓ built in 181ms
+VERIFIED
